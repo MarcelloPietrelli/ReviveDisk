@@ -1,0 +1,171 @@
+{
+  "a11y": {
+    "skipToContent": "跳转到主要内容",
+    "openMenu": "打开导航菜单"
+  },
+  "nav": {
+    "home": "首页",
+    "howItWorks": "使用指南与 CLI",
+    "about": "关于与隐私",
+    "cta": "免费下载",
+    "langLabel": "语言"
+  },
+  "pages": {
+    "home": {
+      "title": "ReviveDisk — 适用于 Windows 的免费数据恢复工具",
+      "description": "ReviveDisk 是一款免费的 Windows 数据恢复软件，支持恢复已删除文件和格式化磁盘（NTFS、FAT32、exFAT、文件雕刻），提供图形界面和命令行版本。"
+    },
+    "howItWorks": {
+      "title": "ReviveDisk 使用指南 — GUI、CLI 与常见问题",
+      "description": "ReviveDisk 图形界面与 ReviveDiskCLI.exe 分步教程、文件雕刻限制说明、簇健康状态与技术常见问题解答。"
+    },
+    "download": {
+      "title": "免费下载 ReviveDisk — SHA-256 校验与系统要求",
+      "description": "下载适用于 Windows 10 和 11 的 ReviveDisk v1.0 绿色版，无容量限制。包含 SHA-256 校验方法与下载前安全须知。"
+    },
+    "about": {
+      "title": "关于作者、免费许可与隐私政策 — ReviveDisk",
+      "description": "了解 ReviveDisk 的开发者、无限制免费许可、100% 本地离线隐私原则及免责声明。"
+    }
+  },
+  "hero": {
+    "tag": "适用于 Windows 10 & 11 的免费软件",
+    "titleBefore": "恢复已删除的文件，",
+    "titleAccent": "无容量限制，无隐藏收费。",
+    "subtitle": "<strong>ReviveDisk</strong> 以安全的只读模式扫描硬盘、U 盘和 SD 卡。以半透明斜体直观展示已删除项目，检测簇完整性，并支持恢复快速格式化后的磁盘。",
+    "badgeFree": "100% 免费（无 GB 限制）",
+    "badgeFs": "NTFS • FAT32 • exFAT • 深度雕刻",
+    "badgeCli": "包含 GUI + CLI",
+    "ctaDownload": "下载 ReviveDisk v1.0",
+    "ctaGuide": "查看教程"
+  },
+  "mock": {
+    "drive": "E:\\ [USB Drive] - NTFS (58 GB)",
+    "filter": "类型：所有文件 | ☑ 仅显示已删除",
+    "treeRoot": "▾ ☑ 所有文件",
+    "treeDocs": "▾ ☐ 文档",
+    "treeInvoices": "☑ 发票 (已删)",
+    "treePhotos": "☐ 照片_2026 (已删)",
+    "colName": "文件名",
+    "colHealth": "恢复状态",
+    "colSize": "大小",
+    "healthGood": "极佳",
+    "healthFair": "一般",
+    "healthBad": "严重",
+    "btnScan": "开始扫描",
+    "btnRecover": "恢复所选"
+  },
+  "features": {
+    "tag": "强大而透明的内核",
+    "title": "专为简单、安全与透明而设计",
+    "subtitle": "许多恢复软件标榜免费，却在扫描后限制仅可恢复 500 MB。ReviveDisk 让你完全免费掌控从扫描到完整性检查的全过程。",
+    "f1Title": "半透明目录视图",
+    "f1Desc": "已删除的文件和文件夹会以半透明斜体保留在原始目录树中，让你一眼区分正常文件与已删除文件。",
+    "f2Title": "真实簇完整性检测",
+    "f2Desc": "直接分析 NTFS <code>$Bitmap</code> 与 FAT 表，判断数据簇是否仍空闲（极佳）、部分占用（一般）或已被覆盖（严重）。",
+    "f3Title": "格式化磁盘恢复 (Carving)",
+    "f3Desc": "深度扫描可直接搜索原始扇区中的 JPG、PNG、PDF、DOCX/XLSX/PPTX、ZIP 和 MP4 文件特征，支持快速格式化恢复。",
+    "f4Title": "实时图片预览",
+    "f4Desc": "双击扫描到的照片（.jpg、.png、.bmp、.gif），即可在保存前直接预览确认图像是否完好。",
+    "f5Title": "只读模式与防覆盖保护",
+    "f5Desc": "源磁盘仅以只读方式打开，内置保护机制会自动禁止将恢复的文件保存回同一驱动器。",
+    "f6Title": "深色主题与多语言支持",
+    "f6Desc": "支持深色/浅色主题切换、自动识别系统语言，并在检测到 SSD TRIM 时主动发出提示。"
+  },
+  "guide": {
+    "tag": "分步使用教程",
+    "title": "如何使用 ReviveDisk",
+    "subtitle": "你可以使用直观的图形界面，也可以通过命令提示符运行 <code>ReviveDiskCLI.exe</code> 实现脚本自动化扫描与恢复。",
+    "tabGui": "图形界面 (GUI)",
+    "tabCli": "命令行 (CLI)",
+    "s1Title": "选择源磁盘或特定文件夹",
+    "s1Desc": "从顶部下拉菜单选择磁盘（如 U 盘或硬盘），或点击<strong>浏览...</strong>缩小范围至指定文件夹。如果磁盘已被格式化，请勾选<strong>深度扫描</strong>。",
+    "s2Title": "开始扫描并查看实时仪表盘",
+    "s2Desc": "点击<strong>开始扫描</strong>。你可以实时看到照片、文档、视频和压缩包的数量统计、进度百分比与剩余时间，随时停止也能保留已扫描结果。",
+    "s3Title": "浏览、预览并勾选文件",
+    "s3Desc": "在左侧目录树浏览或按名称搜索。双击照片可预览内容，右键菜单支持快速批量勾选（例如全选 <code>.pdf</code>）。",
+    "s4Title": "保存到另一个磁盘",
+    "s4Desc": "勾选至少一个文件后，下方会显示目标路径选择框。请选择与源盘<strong>不同的磁盘</strong>文件夹，然后点击<strong>恢复所选</strong>。",
+    "legendGood": "<strong>极佳：</strong>数据簇仍为空闲状态，完整恢复概率极高。",
+    "legendFair": "<strong>一般：</strong>文件存在碎片、来自深度雕刻或部分簇被占用。",
+    "legendBad": "<strong>严重：</strong>数据簇已被新写入的数据覆盖。"
+  },
+  "carving": {
+    "title": "格式化与文件雕刻 (File Carving) 的技术限制",
+    "desc": "在<strong>深度扫描</strong>模式下，软件通过扫描原始扇区匹配已知文件头签名。快速格式化后雕刻恢复的文件<strong>无法保留原始文件名和目录结构</strong>；若文件格式化前严重碎片化，恢复后可能无法打开。对于完全格式化（扇区清零）或已被 SSD TRIM 擦除的数据，任何软件均无法恢复。"
+  },
+  "cli": {
+    "c1": "1. 显示完整命令行帮助信息（使用 /lang:en 或 /lang:it 切换语言）：",
+    "c2": "2. 列出所有已连接磁盘及其文件系统和 SSD / TRIM 状态：",
+    "c3": "3. 仅扫描并在控制台列出 E:\\ 中已删除的文件（不保存）：",
+    "c4": "4. 从 E:\\Documents 恢复所有已删除的 PDF 到 D:\\Recovered：",
+    "c5": "5. 从已格式化磁盘深度恢复（仅恢复极佳状态的图片，无需确认）：",
+    "copy": "复制",
+    "copied": "已复制！",
+    "copyError": "复制失败",
+    "thOption": "参数",
+    "thDesc": "说明",
+    "o1": "仅执行扫描并在控制台输出列表，不复制任何文件。",
+    "o2": "启用深度扫描（文件雕刻），适用于已格式化或损坏的分区。",
+    "o3": "按类别筛选：<code>all</code>、<code>img</code>、<code>doc</code>、<code>media</code>、<code>arch</code>。",
+    "o4": "按文件名或通配符筛选（例如 <code>/name:invoice</code> 或 <code>/name:*.jpg</code>）。",
+    "o5": "按健康状态筛选：<code>all</code>、<code>fair</code>（极佳+一般）、<code>good</code>（仅极佳）。",
+    "o6": "CLI 显示语言：<code>en</code>（默认）、<code>it</code>、<code>es</code>、<code>fr</code>、<code>de</code>、<code>pt</code>、<code>auto</code>。",
+    "o7": "自动确认，适合批处理脚本（<code>.bat</code>）。请务必确保源盘与目标盘不同。"
+  },
+  "faq": {
+    "tag": "常见问题",
+    "title": "还有疑问？",
+    "subtitle": "数据恢复中最常见问题的快速解答。",
+    "q1": "真的完全免费且没有大小限制吗？",
+    "a1": "是的，100% 免费。没有文件数量或 GB 容量限制，也没有隐藏的付费“专业版”，个人和办公均可自由使用。",
+    "q2": "为什么不能把恢复的文件保存回同一个磁盘？",
+    "a2": "向源磁盘写入数据可能会直接覆盖尚未被抹除的空闲簇，导致待恢复文件永久损坏。ReviveDisk 会自动阻止该操作以保护你的数据。",
+    "q3": "可以从已格式化的磁盘恢复文件吗？",
+    "a3": "如果是在机械硬盘、U 盘或 SD 卡上执行了快速格式化，可以开启“深度扫描”按二进制特征找回常见格式文件；如果是完全格式化，扇区已被物理清零，则无法恢复。",
+    "q4": "为什么部分 SSD 上的文件无法恢复？",
+    "a4": "现代固态硬盘启用了 TRIM 指令：文件删除后不久，SSD 主控会主动物理擦除对应闪存块。这是硬件特性限制，所有数据恢复软件都无法绕过。"
+  },
+  "dl": {
+    "tag": "直接下载",
+    "title": "下载 ReviveDisk",
+    "subtitle": "绿色便携压缩包，解压即用（无需安装、无广告插件、无恢复容量限制）。",
+    "safetyTitle": "下载前必读安全准则",
+    "safetyDesc": "请立即停止向丢失文件的磁盘写入任何数据！<strong>切勿将 ReviveDisk 下载或解压到待恢复的同一磁盘</strong>（例如：若在 C:\\ 误删文件，请用其他电脑下载到 U 盘，或保存到 D:\\ 等其他分区）。",
+    "pkgTitle": "ReviveDisk v1.0.0 — 完整绿色包 (GUI + CLI)",
+    "pkgDesc": "包含 <code>ReviveDisk.exe</code>、<code>ReviveDiskCLI.exe</code>、快速指南与免费许可协议。",
+    "metaVer": "版本：<strong>1.0.0 (2026年12月)</strong>",
+    "metaLic": "许可：<strong>Freeware (完全免费)</strong>",
+    "metaSys": "系统：<strong>Windows 10 / 11 (x64 / x86)</strong>",
+    "btnDownload": "从 GitHub Releases 下载 (.zip)",
+    "btnGuide": "阅读使用指南",
+    "smartscreen": "<strong>关于 Windows SmartScreen 与 UAC 提示：</strong>由于独立开源/免费项目未购买商业代码签名证书，Windows 可能会提示<em>“Windows 已保护你的电脑”</em>（请点击<strong>更多信息 → 仍要运行</strong>）。读取底层磁盘扇区需要管理员权限。",
+    "hashTitle": "文件完整性校验 (SHA-256)",
+    "hashDesc": "下载完成后，可通过 PowerShell 计算 ZIP 包的哈希值，并与 GitHub Releases 页面公布的校验码比对：",
+    "reqTitle": "系统要求与技术说明",
+    "req1": "Windows 10 或 Windows 11，需 .NET Framework 4.8（新版 Windows 已内置）。",
+    "req2": "支持 NTFS、FAT32 和 exFAT 格式的机械硬盘、U 盘及 SD 卡。",
+    "req3": "扫描大容量磁盘时建议具备充足内存，并以管理员身份运行。",
+    "req4": "对于开启 TRIM 的现代内置 SSD，已删除的数据块会很快被主控擦除。",
+    "changelogTitle": "v1.0.0 更新说明",
+    "changelogItem": "首个公开发布版本：NTFS/FAT32/exFAT 解析器、文件雕刻、实时图片预览、深浅色主题、6 国语言界面及专用 CLI 工具。"
+  },
+  "about": {
+    "tag": "关于项目",
+    "title": "作者介绍、免费许可与隐私声明",
+    "subtitle": "完全透明地介绍 ReviveDisk 的开发初衷、本地离线原则及免责说明。",
+    "authorTitle": "你好，我是 Marcello",
+    "authorP1": "我开发 <strong>ReviveDisk</strong> 的初衷很简单：为大家提供一个<strong>清晰、轻量且真正免费</strong>的数据恢复工具，避免在急需找回重要文件时被 500 MB 限制或高额订阅卡住。",
+    "authorP2": "本项目基于 <strong>VB.NET (.NET Framework 4.8)</strong> 编写，直接调用 Windows 原生 API，内置独立的 NTFS、FAT32 和 exFAT 二进制解析器，并同时提供图形界面与命令行工具。",
+    "btnGithub": "GitHub 主页",
+    "btnIssues": "反馈 Bug / 建议",
+    "privacyTitle": "100% 本地运行与隐私保护",
+    "privacyDesc": "ReviveDisk 完全在你的电脑本地运行：不收集遥测数据，不会上传任何文件名或预览图至外部服务器，也无需注册登录。本静态网站仅使用浏览器 <code>localStorage</code> 保存你的语言偏好。",
+    "warrantyTitle": "免责声明",
+    "warrantyDesc": "ReviveDisk 按“现状”(AS IS) 免费提供。任何软件都无法保证 100% 恢复成功：最终效果取决于存储介质的物理状况、经过时间以及数据簇是否已被覆盖或 TRIM。"
+  },
+  "footer": {
+    "copyright": "<strong>ReviveDisk</strong> &copy; 2026 Marcello &mdash; 适用于 Windows 的免费软件（个人与商业均可免费使用）。",
+    "disclaimer": "本软件按“现状”(\"AS IS\") 提供，不附带任何明示或暗示的担保。实际恢复效果取决于存储介质的物理状态及数据簇是否被覆盖。"
+  }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="i18n-page" content="about" />
+  <title>Chi sono, Licenza Freeware e Privacy — ReviveDisk</title>
+  <meta name="description" content="Scopri chi ha sviluppato ReviveDisk, la licenza gratuita senza limiti, la politica di privacy offline e le esclusioni di responsabilità." />
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="a11y.skipToContent">Salta al contenuto principale</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-tag" data-i18n="about.tag">Il Progetto</span>
+        <h1 data-i18n="about.title">Chi sono, Licenza e Privacy</h1>
+        <p data-i18n="about.subtitle">Trasparenza totale sullo sviluppo di ReviveDisk, uso offline e limiti di responsabilità.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="about-card">
+          <div class="avatar" aria-hidden="true">M</div>
+          <div>
+            <h2 data-i18n="about.authorTitle">Ciao, sono Marcello</h2>
+            <p data-i18n-html="about.authorP1" style="margin-bottom: 12px; color: var(--text-muted);">
+              Ho sviluppato <strong>ReviveDisk</strong> con un obiettivo semplice: offrire uno strumento di recupero dati <strong>chiaro, leggero e realmente gratuito</strong>, senza blocchi a 500 MB né abbonamenti proprio nel momento di emergenza.
+            </p>
+            <p data-i18n-html="about.authorP2" style="margin-bottom: 18px; color: var(--text-muted);">
+              Il software è scritto in <strong>VB.NET (.NET Framework 4.8)</strong> con accesso diretto alle API native di Windows, parser binari dedicati per NTFS, FAT32 ed exFAT, e doppia interfaccia grafica + riga di comando.
+            </p>
+            <div class="btn-group">
+              <a href="#" data-config-href="profileUrl" class="btn btn-outline" target="_blank" rel="noopener noreferrer" data-i18n="about.btnGithub">Profilo GitHub</a>
+              <a href="#" data-config-href="issuesUrl" class="btn btn-outline" target="_blank" rel="noopener noreferrer" data-i18n="about.btnIssues">Segnala un bug / Feedback</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top: 24px;">
+          <article class="card">
+            <h3 data-i18n="about.privacyTitle">Privacy &amp; Lavoro 100% Offline</h3>
+            <p data-i18n-html="about.privacyDesc">ReviveDisk lavora interamente in locale sul tuo PC: non raccoglie telemetria, non carica nomi di file o anteprime su server esterni e non richiede registrazione. Questo sito statico salva unicamente la tua preferenza di lingua nel <code>localStorage</code> del browser.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="about.warrantyTitle">Esclusione di Responsabilità</h3>
+            <p data-i18n="about.warrantyDesc">ReviveDisk è distribuito gratuitamente "così com'è" (AS IS). Nessun software può garantire il recupero al 100%: l'esito dipende dall'integrità fisica del supporto, dal tempo trascorso e dall'eventuale sovrascrittura o TRIM dei cluster.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="./assets/js/components.js" defer></script>
+  <script src="./assets/js/i18n.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

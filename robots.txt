@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marcellopietrelli.github.io/ReviveDisk/sitemap.xml

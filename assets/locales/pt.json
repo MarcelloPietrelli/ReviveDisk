@@ -1,0 +1,171 @@
+{
+  "a11y": {
+    "skipToContent": "Saltar para o conteúdo principal",
+    "openMenu": "Abrir menu de navegação"
+  },
+  "nav": {
+    "home": "Início",
+    "howItWorks": "Como funciona & CLI",
+    "about": "Sobre & Privacidade",
+    "cta": "Transferir Grátis",
+    "langLabel": "Idioma"
+  },
+  "pages": {
+    "home": {
+      "title": "ReviveDisk — Recuperação de Dados Gratuita para Windows",
+      "description": "O ReviveDisk é um software gratuito para Windows para recuperar ficheiros eliminados e discos formatados (NTFS, FAT32, exFAT, File Carving) com GUI e CLI."
+    },
+    "howItWorks": {
+      "title": "Como funciona o ReviveDisk — Guia GUI, CLI e FAQ",
+      "description": "Guia passo a passo da interface gráfica e do ReviveDiskCLI.exe, explicação do File Carving, estado dos clusters e perguntas frequentes."
+    },
+    "download": {
+      "title": "Transferir ReviveDisk Grátis — SHA-256 e Requisitos",
+      "description": "Transfira o ReviveDisk v1.0 portátil para Windows 10 e 11 sem limite de GB. Verifique o hash SHA-256 e leia as regras de segurança."
+    },
+    "about": {
+      "title": "Sobre, Licença Freeware e Privacidade — ReviveDisk",
+      "description": "Conheça o autor do ReviveDisk, a licença gratuita sem limites, a política de privacidade offline e a isenção de responsabilidade."
+    }
+  },
+  "hero": {
+    "tag": "Freeware para Windows 10 e 11",
+    "titleBefore": "Recupere os seus ficheiros eliminados,",
+    "titleAccent": "sem limites nem surpresas.",
+    "subtitle": "O <strong>ReviveDisk</strong> analisa discos, pens USB e cartões SD em modo seguro só de leitura. Mostra os itens eliminados em semitransparência, verifica a integridade dos clusters e recupera até de discos formatados.",
+    "badgeFree": "100% Gratuito (sem limite de GB)",
+    "badgeFs": "NTFS • FAT32 • exFAT • Carving",
+    "badgeCli": "GUI + CLI incluída",
+    "ctaDownload": "Transferir ReviveDisk v1.0",
+    "ctaGuide": "Como funciona"
+  },
+  "mock": {
+    "drive": "E:\\ [USB Drive] - NTFS (58 GB)",
+    "filter": "Tipo: Todos os ficheiros | ☑ Só eliminados",
+    "treeRoot": "▾ ☑ Todos os ficheiros",
+    "treeDocs": "▾ ☐ Documentos",
+    "treeInvoices": "☑ Faturas (elim.)",
+    "treePhotos": "☐ Fotos_2026 (elim.)",
+    "colName": "Nome",
+    "colHealth": "Estado",
+    "colSize": "Tam.",
+    "healthGood": "Ótimo",
+    "healthFair": "Razoável",
+    "healthBad": "Crítico",
+    "btnScan": "Iniciar Análise",
+    "btnRecover": "Recuperar Selecionados"
+  },
+  "features": {
+    "tag": "Poderoso nos bastidores",
+    "title": "Projetado para ser simples, seguro e transparente",
+    "subtitle": "Muitos programas prometem recuperação gratuita mas bloqueiam nos 500 MB exigindo subscrição. O ReviveDisk dá-lhe controlo total sobre os seus dados.",
+    "f1Title": "Vista Semitransparente",
+    "f1Desc": "Os ficheiros e pastas eliminados aparecem em semitransparência e itálico na sua árvore original para os identificar rapidamente.",
+    "f2Title": "Controlo de Integridade Real",
+    "f2Desc": "Analisa a <code>$Bitmap</code> NTFS e a tabela FAT para indicar se os clusters ainda estão livres (Ótimo), parciais (Razoável) ou substituídos (Crítico).",
+    "f3Title": "Discos Formatados (Carving)",
+    "f3Desc": "Com a Análise Profunda procura diretamente nos setores brutos assinaturas de JPG, PNG, PDF, DOCX/XLSX/PPTX, ZIP e MP4 mesmo após formatação rápida.",
+    "f4Title": "Pré-visualização de Imagens",
+    "f4Desc": "Faça duplo clique em qualquer foto encontrada (.jpg, .png, .bmp, .gif) para verificar a integridade antes de guardar.",
+    "f5Title": "Só de Leitura & Proteção",
+    "f5Desc": "O disco de origem é aberto exclusivamente em modo só de leitura. Um bloqueio automático impede guardar ficheiros recuperados no mesmo disco.",
+    "f6Title": "Tema Escuro e 6 Idiomas",
+    "f6Desc": "Escolha entre Tema Escuro e Claro, deteção automática do idioma (IT, EN, ES, FR, DE, PT) e aviso quando deteta SSD com TRIM."
+  },
+  "guide": {
+    "tag": "Tutorial Passo a Passo",
+    "title": "Como utilizar o ReviveDisk",
+    "subtitle": "Use a interface gráfica guiada ou automatize análises e recuperações com o <code>ReviveDiskCLI.exe</code> na Linha de Comandos.",
+    "tabGui": "Interface Gráfica (GUI)",
+    "tabCli": "Linha de Comandos (CLI)",
+    "s1Title": "Escolha o disco ou pasta de origem",
+    "s1Desc": "Selecione o disco no menu superior (ex. pen USB ou disco rígido) ou use <strong>Procurar...</strong> para limitar a uma pasta. Se o disco foi formatado, marque <strong>Análise Profunda</strong>.",
+    "s2Title": "Inicie e acompanhe o Painel ao Vivo",
+    "s2Desc": "Clique em <strong>Iniciar Análise</strong>. Verá em direto a contagem de Fotos, Documentos, Vídeos e Arquivos encontrados, com percentagem e tempo restante. Pode parar a qualquer momento.",
+    "s3Title": "Explore, verifique e selecione",
+    "s3Desc": "Navegue pela árvore à esquerda ou pesquise por nome. Duplo clique numa foto abre a pré-visualização; botão direito permite seleções rápidas (ex. todos os <code>.pdf</code>).",
+    "s4Title": "Guarde num disco diferente",
+    "s4Desc": "Assim que marcar um item surge a secção de destino. Escolha uma pasta num <strong>disco diferente</strong> da origem e clique em <strong>Recuperar Selecionados</strong>.",
+    "legendGood": "<strong>Ótimo:</strong> clusters ainda livres, recuperação íntegra muito provável.",
+    "legendFair": "<strong>Razoável:</strong> ficheiro fragmentado, via Carving ou parcialmente ocupado.",
+    "legendBad": "<strong>Crítico:</strong> clusters já substituídos por novos dados."
+  },
+  "carving": {
+    "title": "Limites técnicos de Formatação e File Carving",
+    "desc": "No modo <strong>Análise Profunda</strong>, o software lê setores brutos procurando assinaturas binárias conhecidas. Ficheiros recuperados após formatação rápida <strong>perdem os nomes originais e a estrutura de pastas</strong>; ficheiros muito fragmentados podem ficar corrompidos. Nenhum software recupera após formatação completa ou TRIM."
+  },
+  "cli": {
+    "c1": "1. Mostra a ajuda completa dos comandos (adicione /lang:pt para português):",
+    "c2": "2. Lista todos os discos ligados com Sistema de Ficheiros e deteção SSD / TRIM:",
+    "c3": "3. Procura e mostra na consola os ficheiros eliminados em E:\\ sem guardar nada:",
+    "c4": "4. Recupera todos os PDF eliminados de E:\\Documentos para D:\\Recuperacao:",
+    "c5": "5. Recuperação de disco formatado (apenas fotos em estado Ótimo, sem confirmação):",
+    "copy": "Copiar",
+    "copied": "Copiado!",
+    "copyError": "Erro",
+    "thOption": "Opção",
+    "thDesc": "Descrição",
+    "o1": "Executa apenas a análise e mostra os resultados no ecrã sem copiar ficheiros.",
+    "o2": "Análise Profunda (File Carving) para discos formatados ou danificados.",
+    "o3": "Filtra categoria: <code>all</code>, <code>img</code>, <code>doc</code>, <code>media</code>, <code>arch</code>.",
+    "o4": "Filtra por nome ou curingas (ex. <code>/name:fatura</code> ou <code>/name:*.jpg</code>).",
+    "o5": "Filtra estado: <code>all</code>, <code>fair</code> (ótimo+razoável), <code>good</code> (apenas ótimo).",
+    "o6": "Idioma CLI: <code>en</code> (padrão), <code>it</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>pt</code>, <code>auto</code>.",
+    "o7": "Confirmação automática para scripts batch (<code>.bat</code>). Confirme sempre que origem e destino são discos diferentes."
+  },
+  "faq": {
+    "tag": "Perguntas Frequentes",
+    "title": "Tem alguma dúvida?",
+    "subtitle": "Respostas rápidas aos casos mais comuns na recuperação de dados.",
+    "q1": "É mesmo gratuito sem limite de tamanho?",
+    "a1": "Sim, 100%. Não há limite de ficheiros nem de Gigabytes e nenhuma versão \"Pro\" paga escondida. Pode usar livremente em casa ou no trabalho.",
+    "q2": "Porque não posso guardar os ficheiros recuperados no mesmo disco?",
+    "a2": "Escrever no mesmo disco de origem arriscaria substituir exatamente os clusters livres onde ainda estão os seus ficheiros eliminados. O ReviveDisk bloqueia essa ação.",
+    "q3": "Posso recuperar ficheiros de um disco formatado?",
+    "a3": "Sim, se efetuou uma formatação rápida num HDD, pen USB ou cartão SD ativando a Análise Profunda. A formatação completa zera fisicamente todos os setores.",
+    "q4": "Porque é que em alguns SSD os ficheiros são irrecuperáveis?",
+    "a4": "Os SSD modernos usam o comando TRIM: instantes após apagar um ficheiro, o controlador do SSD limpa fisicamente os blocos. É uma limitação de hardware para qualquer software."
+  },
+  "dl": {
+    "tag": "Transferência Direta",
+    "title": "Transferir ReviveDisk",
+    "subtitle": "Pacote portátil pronto a usar (sem instalação obrigatória, zero adware, recuperação ilimitada).",
+    "safetyTitle": "REGRA FUNDAMENTAL ANTES DE TRANSFERIR",
+    "safetyDesc": "Pare imediatamente de usar o disco de onde perdeu os ficheiros! <strong>Não transfira nem extraia o ReviveDisk para o mesmo disco</strong> que precisa analisar (ex. se perdeu ficheiros em C:\\, transfira para uma pen USB noutro PC ou guarde num disco D:\\).",
+    "pkgTitle": "ReviveDisk v1.0.0 — Pacote Completo (GUI + CLI)",
+    "pkgDesc": "Inclui <code>ReviveDisk.exe</code>, <code>ReviveDiskCLI.exe</code>, guias rápidos e licença freeware.",
+    "metaVer": "Versão: <strong>1.0.0 (Dezembro 2026)</strong>",
+    "metaLic": "Licença: <strong>Freeware (Gratuita)</strong>",
+    "metaSys": "Sistema: <strong>Windows 10 / 11 (x64 / x86)</strong>",
+    "btnDownload": "Transferir do GitHub Releases (.zip)",
+    "btnGuide": "Ler o guia",
+    "smartscreen": "<strong>Nota sobre Windows SmartScreen e UAC:</strong> Por ser um projeto independente sem assinatura digital paga, o Windows pode mostrar <em>\"O Windows protegeu o seu PC\"</em> (clique em <strong>Mais informações → Executar mesmo assim</strong>). Requer privilégios de Administrador.",
+    "hashTitle": "Verificação de integridade (SHA-256)",
+    "hashDesc": "Após transferir, verifique a assinatura do ficheiro ZIP comparando com o checksum publicado no GitHub Releases via PowerShell:",
+    "reqTitle": "Requisitos e Notas Técnicas",
+    "req1": "Windows 10 ou Windows 11 com .NET Framework 4.8 (integrado nas versões recentes do Windows).",
+    "req2": "Suporte para discos rígidos mecânicos, pens USB e cartões SD com sistema NTFS, FAT32 ou exFAT.",
+    "req3": "RAM suficiente recomendada para análises completas de discos grandes e privilégios de Administrador.",
+    "req4": "Nos SSD internos modernos com TRIM ativo, os blocos eliminados são limpos rapidamente pelo controlador.",
+    "changelogTitle": "Notas de lançamento v1.0.0",
+    "changelogItem": "Primeira versão pública: analisadores NTFS/FAT32/exFAT, File Carving, pré-visualização de imagens, tema escuro/claro, 6 idiomas e CLI dedicada."
+  },
+  "about": {
+    "tag": "O Projeto",
+    "title": "Sobre, Licença e Privacidade",
+    "subtitle": "Transparência total sobre o desenvolvimento do ReviveDisk, uso offline e limites de responsabilidade.",
+    "authorTitle": "Olá, sou o Marcello",
+    "authorP1": "Desenvolvi o <strong>ReviveDisk</strong> com um objetivo simples: oferecer uma ferramenta de recuperação de dados <strong>clara, leve e verdadeiramente gratuita</strong>, sem bloqueios aos 500 MB nem subscrições num momento de emergência.",
+    "authorP2": "O software é escrito em <strong>VB.NET (.NET Framework 4.8)</strong> com acesso direto às APIs nativas do Windows, analisadores binários para NTFS, FAT32 e exFAT, e interface gráfica + linha de comandos.",
+    "btnGithub": "Perfil GitHub",
+    "btnIssues": "Reportar erro / Feedback",
+    "privacyTitle": "Privacidade & Trabalho 100% Offline",
+    "privacyDesc": "O ReviveDisk funciona totalmente em local no seu PC: não recolhe telemetria, não envia nomes de ficheiros nem pré-visualizações para servidores externos. Este site estático guarda apenas o idioma escolhido no <code>localStorage</code> do navegador.",
+    "warrantyTitle": "Isenção de Responsabilidade",
+    "warrantyDesc": "O ReviveDisk é fornecido gratuitamente \"tal como está\" (AS IS). Nenhum software garante 100% de recuperação: o resultado depende da integridade física do suporte, do tempo decorrido e de eventual substituição ou TRIM dos clusters."
+  },
+  "footer": {
+    "copyright": "<strong>ReviveDisk</strong> &copy; 2026 Marcello &mdash; Freeware para Windows (uso pessoal e comercial gratuito).",
+    "disclaimer": "O software é fornecido \"tal como está\" (\"AS IS\"), sem garantias expressas ou implícitas. A recuperação efetiva depende do estado físico do suporte e da eventual substituição dos clusters."
+  }
+}

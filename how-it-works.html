@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="i18n-page" content="howItWorks" />
+  <title>Come funziona ReviveDisk — Guida GUI, CLI e FAQ</title>
+  <meta name="description" content="Guida passo-passo all'interfaccia grafica e a ReviveDiskCLI.exe, spiegazione del File Carving, stato dei cluster e risposte alle FAQ tecniche." />
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="a11y.skipToContent">Salta al contenuto principale</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="section-tag" data-i18n="guide.tag">Tutorial Passo-Passo</span>
+        <h1 data-i18n="guide.title">Come utilizzare ReviveDisk</h1>
+        <p data-i18n-html="guide.subtitle">Usa l'interfaccia grafica guidata oppure automatizza scansioni e recuperi con <code>ReviveDiskCLI.exe</code> da Prompt dei Comandi.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn" id="tab-gui" role="tab" aria-selected="true" aria-controls="panel-gui" tabindex="0" data-i18n="guide.tabGui">Interfaccia Grafica (GUI)</button>
+          <button class="tab-btn" id="tab-cli" role="tab" aria-selected="false" aria-controls="panel-cli" tabindex="-1" data-i18n="guide.tabCli">Riga di Comando (CLI)</button>
+        </div>
+
+        <div id="panel-gui" class="tab-pane" role="tabpanel" aria-labelledby="tab-gui">
+          <div class="grid-2">
+            <div class="step-card">
+              <div class="step-num">1</div>
+              <div>
+                <h4 data-i18n="guide.s1Title">Scegli disco o cartella di origine</h4>
+                <p data-i18n-html="guide.s1Desc">Seleziona il disco dal menu in alto (es. chiavetta USB o hard disk) oppure usa <strong>Sfoglia...</strong> per restringere la ricerca a una cartella precisa. Se il disco è stato formattato, spunta <strong>Scansione Profonda</strong>.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">2</div>
+              <div>
+                <h4 data-i18n="guide.s2Title">Avvia e segui la Dashboard Live</h4>
+                <p data-i18n-html="guide.s2Desc">Premi <strong>Avvia Scansione</strong>. Vedrai in diretta il conteggio di Foto, Documenti, Video e Archivi trovati, con percentuale e tempo residuo. Puoi fermare in ogni momento mantenendo i risultati.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">3</div>
+              <div>
+                <h4 data-i18n="guide.s3Title">Esplora, verifica e seleziona</h4>
+                <p data-i18n-html="guide.s3Desc">Naviga l'albero a sinistra o cerca per nome. Fai doppio clic su una foto per l'anteprima oppure tasto destro per selezioni rapide (es. tutti i <code>.pdf</code>).</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">4</div>
+              <div>
+                <h4 data-i18n="guide.s4Title">Salva su un disco diverso</h4>
+                <p data-i18n-html="guide.s4Desc">Appena spunti un elemento compare la sezione di destinazione. Scegli una cartella su un <strong>disco diverso</strong> da quello di origine, poi clicca <strong>Recupera Selezionati</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="legend-bar">
+            <div class="legend-item"><span class="dot dot-ok" aria-hidden="true"></span><span data-i18n-html="guide.legendGood"><strong>Ottimo:</strong> cluster ancora liberi, recupero integro molto probabile.</span></div>
+            <div class="legend-item"><span class="dot dot-fair" aria-hidden="true"></span><span data-i18n-html="guide.legendFair"><strong>Discreto:</strong> file frammentato, da Carving o parzialmente occupato.</span></div>
+            <div class="legend-item"><span class="dot dot-bad" aria-hidden="true"></span><span data-i18n-html="guide.legendBad"><strong>Critico:</strong> cluster già sovrascritti da nuovi dati.</span></div>
+          </div>
+
+          <div class="alert-box">
+            <strong data-i18n="carving.title">Limiti tecnici di Formattazione e File Carving</strong>
+            <p data-i18n-html="carving.desc">In modalità <strong>Scansione Profonda</strong>, il software legge i settori grezzi cercando intestazioni binarie note. I file recuperati dopo una formattazione veloce perdono i nomi originali e la struttura delle cartelle.</p>
+          </div>
+        </div>
+
+        <div id="panel-cli" class="tab-pane" role="tabpanel" aria-labelledby="tab-cli" hidden>
+          <div class="cli-box">
+            <div>
+              <span class="cli-comment" data-i18n="cli.c1">1. Mostra la guida completa dei comandi (aggiungi /lang:it per l'italiano):</span>
+              <code class="cmd-text">ReviveDiskCLI.exe /? /lang:it</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-btn data-i18n="cli.copy">Copia</button>
+          </div>
+          <div class="cli-box">
+            <div>
+              <span class="cli-comment" data-i18n="cli.c2">2. Elenca tutti i dischi collegati con File System e rilevamento SSD / TRIM:</span>
+              <code class="cmd-text">ReviveDiskCLI.exe /drives</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-btn data-i18n="cli.copy">Copia</button>
+          </div>
+          <div class="cli-box">
+            <div>
+              <span class="cli-comment" data-i18n="cli.c3">3. Cerca e mostra in console i file cancellati su E:\ senza salvare nulla:</span>
+              <code class="cmd-text">ReviveDiskCLI.exe E:\ /list</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-btn data-i18n="cli.copy">Copia</button>
+          </div>
+          <div class="cli-box">
+            <div>
+              <span class="cli-comment" data-i18n="cli.c4">4. Recupera tutti i PDF cancellati da E:\Documenti salvandoli su D:\Recupero:</span>
+              <code class="cmd-text">ReviveDiskCLI.exe E:\Documenti D:\Recupero /name:*.pdf</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-btn data-i18n="cli.copy">Copia</button>
+          </div>
+          <div class="cli-box">
+            <div>
+              <span class="cli-comment" data-i18n="cli.c5">5. Recupero da disco formattato (solo foto in stato Ottimo, senza conferme):</span>
+              <code class="cmd-text">ReviveDiskCLI.exe E:\ D:\FotoRecuperate /deep /type:img /health:good /y</code>
+            </div>
+            <button type="button" class="copy-btn" data-copy-btn data-i18n="cli.copy">Copia</button>
+          </div>
+
+          <table class="cli-table">
+            <thead>
+              <tr><th data-i18n="cli.thOption">Opzione</th><th data-i18n="cli.thDesc">Descrizione</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>/list</code></td><td data-i18n="cli.o1">Esegue solo la scansione e mostra i risultati a schermo senza copiare file.</td></tr>
+              <tr><td><code>/deep</code></td><td data-i18n="cli.o2">Scansione Profonda (File Carving) per dischi formattati o danneggiati.</td></tr>
+              <tr><td><code>/type:&lt;cat&gt;</code></td><td data-i18n-html="cli.o3">Filtra categoria: <code>all</code>, <code>img</code>, <code>doc</code>, <code>media</code>, <code>arch</code>.</td></tr>
+              <tr><td><code>/name:&lt;filtro&gt;</code></td><td data-i18n-html="cli.o4">Filtra per nome o caratteri jolly (es. <code>/name:fattura</code> o <code>/name:*.jpg</code>).</td></tr>
+              <tr><td><code>/health:&lt;stato&gt;</code></td><td data-i18n-html="cli.o5">Filtra stato recupero: <code>all</code>, <code>fair</code> (ottimo+discreto), <code>good</code> (solo ottimo).</td></tr>
+              <tr><td><code>/lang:&lt;cod&gt;</code></td><td data-i18n-html="cli.o6">Lingua CLI: <code>en</code> (default), <code>it</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>pt</code>, <code>auto</code>.</td></tr>
+              <tr><td><code>/y</code></td><td data-i18n-html="cli.o7">Conferma automatica per script batch (<code>.bat</code>). Verifica sempre che origine e destinazione siano dischi diversi.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="bg-alt">
+      <div class="container">
+        <span class="section-tag" data-i18n="faq.tag">Domande Frequenti</span>
+        <h2 data-i18n="faq.title">Hai qualche dubbio?</h2>
+        <p class="section-sub" data-i18n="faq.subtitle">Le risposte rapide ai casi più comuni nel recupero dati.</p>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a1">
+              <span data-i18n="faq.q1">È davvero gratis senza limiti di dimensione?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-a1" class="faq-a" hidden data-i18n="faq.a1">Sì, al 100%. Non c'è nessun limite di file o Gigabyte e nessuna versione "Pro" a pagamento nascosta.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a2">
+              <span data-i18n="faq.q2">Perché non posso salvare i file recuperati sullo stesso disco?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-a2" class="faq-a" hidden data-i18n="faq.a2">Scrivere sullo stesso disco rischierebbe di sovrascrivere proprio i cluster liberi dove si trovano i file cancellati.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a3">
+              <span data-i18n="faq.q3">Posso recuperare file da un disco formattato?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-a3" class="faq-a" hidden data-i18n="faq.a3">Sì, dopo una formattazione veloce tramite Scansione Profonda. La formattazione completa invece azzera i settori rendendo il recupero impossibile.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-a4">
+              <span data-i18n="faq.q4">Perché su alcuni SSD i file risultano irrecuperabili?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-a4" class="faq-a" hidden data-i18n="faq.a4">Gli SSD moderni utilizzano il comando TRIM che pulisce fisicamente i blocchi eliminati. È un limite hardware valido per ogni software.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="./assets/js/components.js" defer></script>
+  <script src="./assets/js/i18n.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

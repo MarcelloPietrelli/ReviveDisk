@@ -1,0 +1,171 @@
+{
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open navigation menu"
+  },
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How It Works & CLI",
+    "about": "About & Privacy",
+    "cta": "Free Download",
+    "langLabel": "Language"
+  },
+  "pages": {
+    "home": {
+      "title": "ReviveDisk — Free Data Recovery for Windows",
+      "description": "ReviveDisk is a free Windows utility to recover deleted files and formatted drives (NTFS, FAT32, exFAT, File Carving) with GUI and CLI."
+    },
+    "howItWorks": {
+      "title": "How ReviveDisk Works — GUI, CLI Guide & FAQ",
+      "description": "Step-by-step guide for the graphical interface and ReviveDiskCLI.exe, File Carving explanation, cluster health status and technical FAQs."
+    },
+    "download": {
+      "title": "Download ReviveDisk Free — SHA-256 & Requirements",
+      "description": "Download ReviveDisk v1.0 portable for Windows 10 & 11 with zero GB limits. Verify SHA-256 hash and read safety rules before downloading."
+    },
+    "about": {
+      "title": "About, Freeware License & Privacy — ReviveDisk",
+      "description": "Learn about the creator of ReviveDisk, unlimited freeware license, offline privacy policy and legal disclaimer."
+    }
+  },
+  "hero": {
+    "tag": "Freeware for Windows 10 & 11",
+    "titleBefore": "Recover your deleted files,",
+    "titleAccent": "no limits, no surprises.",
+    "subtitle": "<strong>ReviveDisk</strong> scans drives, USB sticks and SD cards in safe read-only mode. Displays deleted items semi-transparently, verifies cluster health and recovers even from formatted drives.",
+    "badgeFree": "100% Free (no GB limit)",
+    "badgeFs": "NTFS • FAT32 • exFAT • Carving",
+    "badgeCli": "GUI + CLI included",
+    "ctaDownload": "Download ReviveDisk v1.0",
+    "ctaGuide": "How it works"
+  },
+  "mock": {
+    "drive": "E:\\ [USB Drive] - NTFS (58 GB)",
+    "filter": "Type: All files | ☑ Deleted only",
+    "treeRoot": "▾ ☑ All files",
+    "treeDocs": "▾ ☐ Documents",
+    "treeInvoices": "☑ Invoices (del.)",
+    "treePhotos": "☐ Photos_2026 (del.)",
+    "colName": "File Name",
+    "colHealth": "Recovery Status",
+    "colSize": "Size",
+    "healthGood": "Excellent",
+    "healthFair": "Fair",
+    "healthBad": "Critical",
+    "btnScan": "Start Scan",
+    "btnRecover": "Recover Selected"
+  },
+  "features": {
+    "tag": "Powerful Under the Hood",
+    "title": "Built to be simple, safe and transparent",
+    "subtitle": "Many recovery tools promise free scanning but lock you behind a 500 MB paywall. ReviveDisk gives you full control over your data, from scanning to integrity checks.",
+    "f1Title": "Semi-Transparent View",
+    "f1Desc": "Deleted files and folders appear semi-transparent and italicized inside their original folder tree so you can spot them immediately.",
+    "f2Title": "Real Integrity Check",
+    "f2Desc": "Inspects the NTFS <code>$Bitmap</code> and FAT table to tell whether clusters are still free (Excellent), partial (Fair) or overwritten (Critical).",
+    "f3Title": "Formatted Drives (Carving)",
+    "f3Desc": "Deep Scan searches raw sectors for JPG, PNG, PDF, DOCX/XLSX/PPTX, ZIP and MP4 signatures even after a quick format.",
+    "f4Title": "Live Image Preview",
+    "f4Desc": "Double-click any discovered photo (.jpg, .png, .bmp, .gif) to inspect its integrity before saving it.",
+    "f5Title": "Read-Only & Write Guard",
+    "f5Desc": "The source drive is opened strictly in read-only mode. A built-in guard blocks saving recovered files back onto the same drive.",
+    "f6Title": "Dark Theme & 6 Languages",
+    "f6Desc": "Switch between Dark and Light themes, auto-detects system language (IT, EN, ES, FR, DE, PT) and warns when SSD TRIM is detected."
+  },
+  "guide": {
+    "tag": "Step-by-Step Tutorial",
+    "title": "How to use ReviveDisk",
+    "subtitle": "Use the guided graphical interface or automate scans and recovery with <code>ReviveDiskCLI.exe</code> from Command Prompt.",
+    "tabGui": "Graphical Interface (GUI)",
+    "tabCli": "Command Line (CLI)",
+    "s1Title": "Select source drive or folder",
+    "s1Desc": "Pick the drive from the top dropdown (e.g. USB stick or HDD) or use <strong>Browse...</strong> to narrow down to a specific folder. If the drive was formatted, check <strong>Deep Scan</strong>.",
+    "s2Title": "Start & watch the Live Dashboard",
+    "s2Desc": "Click <strong>Start Scan</strong>. You will see live counters for Photos, Documents, Videos and Archives found, with percentage and ETA. Stop anytime without losing results.",
+    "s3Title": "Browse, verify and select",
+    "s3Desc": "Explore the folder tree or search by name. Double-click a photo to preview it, or right-click for quick actions (e.g. check all <code>.pdf</code> files).",
+    "s4Title": "Save to a different drive",
+    "s4Desc": "As soon as you check an item, the destination bar appears. Pick a folder on a <strong>different drive</strong> from the source, then click <strong>Recover Selected</strong>.",
+    "legendGood": "<strong>Excellent:</strong> clusters are still free, intact recovery highly likely.",
+    "legendFair": "<strong>Fair:</strong> fragmented file, carved file or partially occupied.",
+    "legendBad": "<strong>Critical:</strong> clusters already overwritten by new data."
+  },
+  "carving": {
+    "title": "Technical limits of Formatting & File Carving",
+    "desc": "In <strong>Deep Scan</strong> mode, raw sectors are scanned for known binary file headers. Recovered files after a quick format <strong>lose their original filenames and folder hierarchy</strong>, and heavily fragmented files may be damaged. No software can recover data after a full format (sector zero-fill) or SSD TRIM wipe."
+  },
+  "cli": {
+    "c1": "1. Display full command help (append /lang:en or /lang:it):",
+    "c2": "2. List all connected drives with File System and SSD / TRIM detection:",
+    "c3": "3. Scan and print deleted files on E:\\ without saving anything:",
+    "c4": "4. Recover all deleted PDFs from E:\\Documents to D:\\Recovered:",
+    "c5": "5. Recover from formatted drive (Excellent photos only, unattended):",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "copyError": "Error",
+    "thOption": "Option",
+    "thDesc": "Description",
+    "o1": "Scan only and print results in console without copying files.",
+    "o2": "Deep Scan (File Carving) for formatted or damaged drives.",
+    "o3": "Filter category: <code>all</code>, <code>img</code>, <code>doc</code>, <code>media</code>, <code>arch</code>.",
+    "o4": "Filter by name or wildcards (e.g. <code>/name:invoice</code> or <code>/name:*.jpg</code>).",
+    "o5": "Filter recovery health: <code>all</code>, <code>fair</code> (excellent+fair), <code>good</code> (excellent only).",
+    "o6": "CLI language: <code>en</code> (default), <code>it</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>pt</code>, <code>auto</code>.",
+    "o7": "Auto-confirm for batch scripts (<code>.bat</code>). Always ensure source and destination are different drives."
+  },
+  "faq": {
+    "tag": "Frequently Asked Questions",
+    "title": "Got any questions?",
+    "subtitle": "Quick answers to the most common data recovery scenarios.",
+    "q1": "Is it really free with no size limits?",
+    "a1": "Yes, 100%. There are no file count or Gigabyte caps and no hidden paid \"Pro\" tier. You can use it freely at home, school or work.",
+    "q2": "Why can't I save recovered files to the same drive?",
+    "a2": "Writing back to the source drive risks overwriting the very free clusters holding your deleted data. ReviveDisk blocks this automatically to protect your files.",
+    "q3": "Can I recover files from a formatted drive?",
+    "a3": "Yes, if you ran a quick format on an HDD, USB flash drive or SD card. Enable Deep Scan to search binary file signatures. A full format overwrites all sectors physically.",
+    "q4": "Why are files unrecoverable on some SSDs?",
+    "a4": "Modern SSDs use the TRIM command: moments after a file is deleted, the SSD controller physically erases those memory blocks. This is a hardware limitation affecting all recovery tools."
+  },
+  "dl": {
+    "tag": "Direct Download",
+    "title": "Download ReviveDisk",
+    "subtitle": "Ready-to-run portable package (no installer required, zero adware, unlimited file recovery).",
+    "safetyTitle": "CRITICAL RULE BEFORE DOWNLOADING",
+    "safetyDesc": "Stop using the drive containing your lost files immediately! <strong>Do not download or extract ReviveDisk onto the drive you need to recover from</strong> (e.g., if you lost files on C:\\, download it to a USB stick from another PC or save it to a secondary drive D:\\).",
+    "pkgTitle": "ReviveDisk v1.0.0 — Full Package (GUI + CLI)",
+    "pkgDesc": "Includes <code>ReviveDisk.exe</code>, <code>ReviveDiskCLI.exe</code>, quick guides and freeware license.",
+    "metaVer": "Version: <strong>1.0.0 (December 2026)</strong>",
+    "metaLic": "License: <strong>Freeware (Free)</strong>",
+    "metaSys": "OS: <strong>Windows 10 / 11 (x64 / x86)</strong>",
+    "btnDownload": "Download from GitHub Releases (.zip)",
+    "btnGuide": "Read the guide",
+    "smartscreen": "<strong>Windows SmartScreen & UAC Note:</strong> As an independent project without a paid code-signing certificate, Windows may show <em>\"Windows protected your PC\"</em> (click <strong>More info → Run anyway</strong>). Administrator rights are required to read raw disk sectors.",
+    "hashTitle": "Integrity Verification (SHA-256)",
+    "hashDesc": "After downloading, verify the ZIP checksum against the official hash on the GitHub Releases page using PowerShell:",
+    "reqTitle": "System Requirements & Notes",
+    "req1": "Windows 10 or Windows 11 with .NET Framework 4.8 (built into recent Windows versions).",
+    "req2": "Supports mechanical HDDs, USB drives and SD cards formatted as NTFS, FAT32 or exFAT.",
+    "req3": "Sufficient RAM recommended for full scans of large drives, plus Administrator privileges.",
+    "req4": "On modern internal SSDs with TRIM enabled, deleted blocks are wiped quickly by the hardware controller.",
+    "changelogTitle": "Release Notes v1.0.0",
+    "changelogItem": "Initial public release: NTFS/FAT32/exFAT parsers, File Carving, live image preview, dark/light theme, 6 UI languages and dedicated CLI."
+  },
+  "about": {
+    "tag": "The Project",
+    "title": "About, Freeware License & Privacy",
+    "subtitle": "Full transparency on how ReviveDisk is built, offline privacy and liability limits.",
+    "authorTitle": "Hi, I'm Marcello",
+    "authorP1": "I built <strong>ReviveDisk</strong> with a simple goal: to offer a <strong>clear, lightweight and truly free</strong> data recovery tool, without 500 MB paywalls when an emergency strikes.",
+    "authorP2": "The project is written in <strong>VB.NET (.NET Framework 4.8)</strong> using direct Windows native APIs, custom binary parsers for NTFS, FAT32 and exFAT, and both a graphical and command-line interface.",
+    "btnGithub": "GitHub Profile",
+    "btnIssues": "Report a Bug / Feedback",
+    "privacyTitle": "100% Offline Privacy",
+    "privacyDesc": "ReviveDisk runs completely locally on your PC: it collects no telemetry, uploads no filenames or previews to external servers, and requires no account. This static website only stores your language choice in your browser's <code>localStorage</code>.",
+    "warrantyTitle": "Disclaimer of Warranty",
+    "warrantyDesc": "ReviveDisk is provided free of charge \"AS IS\". No software can guarantee 100% recovery: success depends on drive hardware health, elapsed time and whether clusters were overwritten or TRIMmed."
+  },
+  "footer": {
+    "copyright": "<strong>ReviveDisk</strong> &copy; 2026 Marcello &mdash; Freeware for Windows (free personal and commercial use).",
+    "disclaimer": "Software provided \"AS IS\", without express or implied warranties. Actual recovery depends on physical media health and cluster overwriting."
+  }
+}

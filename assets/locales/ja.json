@@ -1,0 +1,171 @@
+{
+  "a11y": {
+    "skipToContent": "メインコンテンツへスキップ",
+    "openMenu": "ナビゲーションメニューを開く"
+  },
+  "nav": {
+    "home": "ホーム",
+    "howItWorks": "使い方 & CLI",
+    "about": "概要 & プライバシー",
+    "cta": "無料ダウンロード",
+    "langLabel": "言語"
+  },
+  "pages": {
+    "home": {
+      "title": "ReviveDisk — Windows向け無料データ復元ソフト",
+      "description": "ReviveDiskは、削除されたファイルやフォーマットされたドライブ（NTFS、FAT32、exFAT、ファイルカービング）を復元できるWindows用の無料ソフトウェア（GUI・CLI対応）です。"
+    },
+    "howItWorks": {
+      "title": "ReviveDisk の使い方 — GUI・CLI ガイド & FAQ",
+      "description": "グラフィカル画面と ReviveDiskCLI.exe の操作手順、ファイルカービングの仕組み、クラスタ健全性、技術的なよくある質問を解説。"
+    },
+    "download": {
+      "title": "ReviveDisk 無料ダウンロード — SHA-256 と動作要件",
+      "description": "Windows 10 / 11 対応の容量無制限ポータブル版 ReviveDisk v1.0 をダウンロード。SHA-256 ハッシュ検証方法とダウンロード前の安全ルールを確認できます。"
+    },
+    "about": {
+      "title": "開発者・フリーウェアライセンス・プライバシー — ReviveDisk",
+      "description": "ReviveDisk の開発経緯、容量無制限の無料ライセンス、完全オフラインのプライバシー方針、免責事項について。"
+    }
+  },
+  "hero": {
+    "tag": "Windows 10 & 11 用フリーウェア",
+    "titleBefore": "削除したファイルを復元、",
+    "titleAccent": "容量制限なし・追加料金なし。",
+    "subtitle": "<strong>ReviveDisk</strong> は HDD、USB メモリ、SD カードを安全な読み取り専用モードでスキャンします。削除済み項目を半透明で表示し、クラスタの健全性を確認してフォーマット済みドライブからも復元できます。",
+    "badgeFree": "100% 無料（GB制限なし）",
+    "badgeFs": "NTFS • FAT32 • exFAT • カービング",
+    "badgeCli": "GUI + CLI 同梱",
+    "ctaDownload": "ReviveDisk v1.0 をダウンロード",
+    "ctaGuide": "使い方を見る"
+  },
+  "mock": {
+    "drive": "E:\\ [USB Drive] - NTFS (58 GB)",
+    "filter": "種類: すべて | ☑ 削除済みのみ",
+    "treeRoot": "▾ ☑ すべてのファイル",
+    "treeDocs": "▾ ☐ ドキュメント",
+    "treeInvoices": "☑ 請求書 (削除済)",
+    "treePhotos": "☐ 写真_2026 (削除済)",
+    "colName": "ファイル名",
+    "colHealth": "復元状態",
+    "colSize": "サイズ",
+    "healthGood": "良好",
+    "healthFair": "普通",
+    "healthBad": "危険",
+    "btnScan": "スキャン開始",
+    "btnRecover": "選択項目を復元"
+  },
+  "features": {
+    "tag": "シンプルさと高い安全性",
+    "title": "わかりやすく、安全で、透明性の高い設計",
+    "subtitle": "多くの復元ソフトは無料を謳いながら 500 MB で課金を求めます。ReviveDisk はスキャンから整合性確認まで完全無料でコントロールできます。",
+    "f1Title": "半透明ツリー表示",
+    "f1Desc": "削除されたファイルやフォルダは元のフォルダ構造内に半透明・斜体で表示され、一目で判別できます。",
+    "f2Title": "リアルな整合性チェック",
+    "f2Desc": "NTFS の <code>$Bitmap</code> や FAT テーブルを解析し、クラスタが空き（良好）・一部使用（普通）・上書き済み（危険）かを判定します。",
+    "f3Title": "フォーマット済み対応 (Carving)",
+    "f3Desc": "ディープスキャンにより生セクタから JPG、PNG、PDF、DOCX/XLSX/PPTX、ZIP、MP4 の署名を直接検索します。",
+    "f4Title": "リアルタイム画像プレビュー",
+    "f4Desc": "見つかった写真（.jpg, .png, .bmp, .gif）をダブルクリックし、保存前に破損がないかプレビュー確認できます。",
+    "f5Title": "読み取り専用＆上書き防止",
+    "f5Desc": "元のドライブは読み取り専用で開かれます。復元先として同じドライブを指定できない安全ガードを搭載しています。",
+    "f6Title": "ダークテーマ＆6言語対応",
+    "f6Desc": "ダーク／ライトテーマの切り替え、システム言語の自動検出、SSD の TRIM 検出時の警告表示に対応しています。"
+  },
+  "guide": {
+    "tag": "ステップバイステップガイド",
+    "title": "ReviveDisk の使い方",
+    "subtitle": "直感的な GUI を使うか、コマンドプロンプトから <code>ReviveDiskCLI.exe</code> を実行してスキャンや復元を自動化できます。",
+    "tabGui": "グラフィカル画面 (GUI)",
+    "tabCli": "コマンドライン (CLI)",
+    "s1Title": "元のドライブまたはフォルダを選択",
+    "s1Desc": "上部のメニューからドライブ（USBメモリやHDD等）を選ぶか、<strong>参照...</strong>で特定フォルダに絞り込みます。フォーマット後の場合は<strong>ディープスキャン</strong>にチェックを入れてください。",
+    "s2Title": "スキャン開始とライブダッシュボード",
+    "s2Desc": "<strong>スキャン開始</strong>を押します。見つかった写真・文書・動画・アーカイブ数や進捗率、残り時間をリアルタイムで確認でき、途中停止しても結果は保持されます。",
+    "s3Title": "確認・プレビュー・選択",
+    "s3Desc": "左側のツリーを辿るか名前で検索します。写真をダブルクリックするとプレビューでき、右クリックで拡張子一括選択（例：すべての <code>.pdf</code>）が可能です。",
+    "s4Title": "別のドライブに保存",
+    "s4Desc": "1つ以上チェックすると保存先欄が表示されます。元のドライブとは<strong>別のドライブ</strong>上のフォルダを選び、<strong>選択項目を復元</strong>をクリックします。",
+    "legendGood": "<strong>良好:</strong> クラスタはまだ空き状態で、完全な復元の可能性が高いです。",
+    "legendFair": "<strong>普通:</strong> 断片化、カービング検出、または一部が別データで占有されています。",
+    "legendBad": "<strong>危険:</strong> クラスタがすでに新しいデータで上書きされています。"
+  },
+  "carving": {
+    "title": "フォーマットとファイルカービングの技術的制限",
+    "desc": "<strong>ディープスキャン</strong>では生セクタから既知のバイナリヘッダを直接検索します。クイックフォーマット後のカービング復元では<strong>元のファイル名やフォルダ構造は失われ</strong>、断片化の激しいファイルは破損する場合があります。完全フォーマット（ゼロフィル）や SSD の TRIM 実行後はどのソフトでも復元できません。"
+  },
+  "cli": {
+    "c1": "1. 全コマンドのヘルプを表示（言語指定は /lang:en や /lang:it）：",
+    "c2": "2. 接続されている全ドライブのファイルシステムと SSD / TRIM 検出を表示：",
+    "c3": "3. 保存せず E:\\ 上の削除済みファイルをスキャンしてコンソールに表示：",
+    "c4": "4. E:\\Documents の削除済み PDF をすべて D:\\Recovered に復元：",
+    "c5": "5. フォーマット済みドライブから復元（状態「良好」の写真のみ・確認なし）：",
+    "copy": "コピー",
+    "copied": "コピー完了!",
+    "copyError": "エラー",
+    "thOption": "オプション",
+    "thDesc": "説明",
+    "o1": "スキャンのみ実行し、ファイルをコピーせず結果を画面に表示します。",
+    "o2": "フォーマット済み・破損ドライブ向けのディープスキャン（ファイルカービング）。",
+    "o3": "カテゴリ指定: <code>all</code>, <code>img</code>, <code>doc</code>, <code>media</code>, <code>arch</code>。",
+    "o4": "名前やワイルドカードで絞り込み（例: <code>/name:invoice</code> または <code>/name:*.jpg</code>）。",
+    "o5": "復元状態で絞り込み: <code>all</code>, <code>fair</code> (良好+普通), <code>good</code> (良好のみ)。",
+    "o6": "CLI 表示言語: <code>en</code> (既定), <code>it</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>pt</code>, <code>auto</code>。",
+    "o7": "バッチスクリプト（<code>.bat</code>）用の自動承認。元と保存先が別ドライブであることを必ず確認してください。"
+  },
+  "faq": {
+    "tag": "よくある質問",
+    "title": "疑問点はありませんか？",
+    "subtitle": "データ復元でよくある質問への回答です。",
+    "q1": "本当に容量制限なしで完全無料ですか？",
+    "a1": "はい、100% 無料です。ファイル数やギガバイトの上限はなく、隠れた有料「Pro」版もありません。個人利用・商用利用ともに自由に使えます。",
+    "q2": "なぜ同じドライブに復元ファイルを保存できないのですか？",
+    "a2": "元のドライブへ書き込むと、まだ残っている削除済みデータの空きクラスタ自体を上書きしてしまう恐れがあるためです。ReviveDisk はデータ保護のため自動ブロックします。",
+    "q3": "フォーマットしたドライブから復元できますか？",
+    "a3": "HDD・USBメモリ・SDカードでクイックフォーマットを行った場合は、ディープスキャンを有効にすることで署名ベースでの復元が可能です。完全フォーマットでは全セクタが消去されます。",
+    "q4": "一部の SSD でファイルが復元できないのはなぜですか？",
+    "a4": "現代の SSD は TRIM コマンドを使用しており、ファイル削除の直後にコントローラが物理メモリブロックを消去します。これはすべての復元ソフトに共通するハードウェア上の制限です。"
+  },
+  "dl": {
+    "tag": "ダイレクトダウンロード",
+    "title": "ReviveDisk をダウンロード",
+    "subtitle": "インストール不要ですぐ使えるポータブル版（アドウェアなし・復元容量無制限）。",
+    "safetyTitle": "ダウンロード前の最重要ルール",
+    "safetyDesc": "ファイルを失ったドライブの使用を今すぐ中止してください！<strong>復元したいドライブ自体には ReviveDisk をダウンロード・展開しないでください</strong>（例：C:\\ で消えた場合は別 PC で USB メモリに保存するか、D:\\ 等の別ドライブに保存してください）。",
+    "pkgTitle": "ReviveDisk v1.0.0 — フルパッケージ (GUI + CLI)",
+    "pkgDesc": "<code>ReviveDisk.exe</code>、<code>ReviveDiskCLI.exe</code>、クイックガイド、フリーウェアライセンスを含みます。",
+    "metaVer": "バージョン: <strong>1.0.0 (2026年12月)</strong>",
+    "metaLic": "ライセンス: <strong>Freeware (無料)</strong>",
+    "metaSys": "対応OS: <strong>Windows 10 / 11 (x64 / x86)</strong>",
+    "btnDownload": "GitHub Releases からダウンロード (.zip)",
+    "btnGuide": "使い方を読む",
+    "smartscreen": "<strong>Windows SmartScreen と UAC について:</strong> 有料のコード署名証明書を持たない個人開発プロジェクトのため、初回起動時に<em>「Windows によって PC が保護されました」</em>と表示される場合があります（<strong>詳細情報 → 実行</strong>）。セクタ読み取りには管理者権限が必要です。",
+    "hashTitle": "整合性検証 (SHA-256)",
+    "hashDesc": "ダウンロード後、PowerShell で ZIP のハッシュ値を計算し、GitHub Releases 記載のチェックサムと一致することを確認してください：",
+    "reqTitle": "動作要件と技術メモ",
+    "req1": "Windows 10 または Windows 11（.NET Framework 4.8 標準搭載環境）。",
+    "req2": "NTFS、FAT32、exFAT 形式の HDD、USB メモリ、SD カードに対応。",
+    "req3": "大容量ドライブの全スキャンには十分な RAM と管理者権限が必要です。",
+    "req4": "TRIM 有効な最新内蔵 SSD では、削除ブロックがコントローラにより高速消去されます。",
+    "changelogTitle": "リリースノート v1.0.0",
+    "changelogItem": "初回公開リリース：NTFS/FAT32/exFAT パーサ、ファイルカービング、画像ライブプレビュー、ダーク/ライトテーマ、6言語対応、専用 CLI。"
+  },
+  "about": {
+    "tag": "プロジェクトについて",
+    "title": "開発者・ライセンス・プライバシー",
+    "subtitle": "ReviveDisk の開発方針、オフライン動作の安全性、免責事項について公開しています。",
+    "authorTitle": "こんにちは、Marcello です",
+    "authorP1": "<strong>ReviveDisk</strong> はシンプルな目的で作りました。大切なファイルを失った緊急時に 500 MB 制限や高額なサブスクリプションに悩まされず、誰でも使える<strong>明快で軽量・完全無料</strong>のデータ復元ツールを提供することです。",
+    "authorP2": "本ソフトは <strong>VB.NET (.NET Framework 4.8)</strong> で記述され、Windows ネイティブ API の直接呼び出し、NTFS/FAT32/exFAT 専用バイナリパーサ、GUI と CLI の両インターフェースを備えています。",
+    "btnGithub": "GitHub プロフィール",
+    "btnIssues": "バグ報告 / フィードバック",
+    "privacyTitle": "100% オフライン＆プライバシー保護",
+    "privacyDesc": "ReviveDisk はお使いの PC 内で完全にローカル動作します。テレメトリ収集や、ファイル名・プレビュー画像の外部送信は一切行いません。本静的サイトも選択した言語をブラウザの <code>localStorage</code> に保存するだけです。",
+    "warrantyTitle": "免責事項",
+    "warrantyDesc": "ReviveDisk は「現状のまま」(AS IS) で無償提供されます。いかなるソフトも 100% の復元を保証することはできず、結果は記録媒体の物理的状態、経過時間、上書きや TRIM の有無に依存します。"
+  },
+  "footer": {
+    "copyright": "<strong>ReviveDisk</strong> &copy; 2026 Marcello &mdash; Windows 用フリーウェア（個人・商用利用ともに無料）。",
+    "disclaimer": "本ソフトウェアは「現状のまま」(\"AS IS\") で提供され、明示・黙示を問わず一切の保証を行いません。実際の復元可否は媒体の物理状態やクラスタ上書き状況に依存します。"
+  }
+}

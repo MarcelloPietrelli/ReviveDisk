@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Sfondo scuro professionale -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E334D"/>
+      <stop offset="55%" stop-color="#162233"/>
+      <stop offset="100%" stop-color="#0E141D"/>
+    </linearGradient>
+
+    <!-- Bagliore leggero di sfondo -->
+    <radialGradient id="glowGrad" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gradiente arco di recupero (Azzurro -> Verde Smeraldo) -->
+    <linearGradient id="arcGrad" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#0078D7"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+
+    <!-- Gradiente documento (nitido in alto, leggero effetto recupero in basso) -->
+    <linearGradient id="docGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E2EEFF"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <!-- Ombra morbida sotto documento e arco -->
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.40"/>
+    </filter>
+  </defs>
+
+  <!-- Base quadrata arrotondata stile Windows 11 -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#glowGrad)"/>
+  <rect x="26" y="26" width="460" height="460" rx="102" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="3"/>
+
+  <!-- Arco circolare di ripristino (270 gradi antiorario) -->
+  <g filter="url(#softShadow)">
+    <path d="M 136 376 A 170 170 0 1 0 136 136"
+          fill="none"
+          stroke="url(#arcGrad)"
+          stroke-width="34"
+          stroke-linecap="round"/>
+
+    <!-- Punta della freccia -->
+    <polygon points="108,164 118,98 174,154"
+             fill="#22C55E"
+             stroke="#22C55E"
+             stroke-width="6"
+             stroke-linejoin="round"/>
+  </g>
+
+  <!-- Documento al centro -->
+  <g filter="url(#softShadow)">
+    <path d="M 196 154 L 292 154 L 334 196 L 334 340 A 18 18 0 0 1 316 358 L 196 358 A 18 18 0 0 1 178 340 L 178 172 A 18 18 0 0 1 196 154 Z"
+          fill="url(#docGrad)"/>
+
+    <!-- Angolo piegato -->
+    <path d="M 292 154 L 292 184 A 12 12 0 0 0 304 196 L 334 196 Z"
+          fill="#93C5FD"/>
+
+    <!-- Righe di contenuto del file -->
+    <rect x="204" y="224" width="84" height="14" rx="7" fill="#0078D7"/>
+    <rect x="204" y="254" width="104" height="14" rx="7" fill="#0EA5E9" fill-opacity="0.85"/>
+    <rect x="204" y="284" width="72" height="14" rx="7" fill="#22C55E" fill-opacity="0.75"/>
+  </g>
+</svg>

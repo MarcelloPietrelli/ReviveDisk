@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="i18n-page" content="home" />
+  <title>ReviveDisk — Recupero Dati Gratuito per Windows</title>
+  <meta name="description" content="ReviveDisk è un software freeware per Windows per recuperare file cancellati e dischi formattati (NTFS, FAT32, exFAT, File Carving) con GUI e CLI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ReviveDisk — Recupero Dati Gratuito per Windows" />
+  <meta property="og:description" content="Recupera file cancellati e dischi formattati su Windows in sola lettura, gratis e senza limiti di GB." />
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ReviveDisk",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "UtilitiesApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="a11y.skipToContent">Salta al contenuto principale</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="section-tag" data-i18n="hero.tag">Freeware per Windows 10 &amp; 11</span>
+          <h1>
+            <span data-i18n="hero.titleBefore">Recupera i tuoi file cancellati,</span>
+            <span data-i18n="hero.titleAccent">senza limiti né sorprese.</span>
+          </h1>
+          <p data-i18n-html="hero.subtitle">
+            <strong>ReviveDisk</strong> scansiona dischi, chiavette USB e schede SD in modalità sicura di sola lettura.
+            Mostra gli elementi cancellati in semitrasparenza, verifica l'integrità dei cluster e recupera anche da dischi formattati.
+          </p>
+
+          <div class="hero-badges">
+            <span class="pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span data-i18n="hero.badgeFree">100% Gratuito (nessun limite GB)</span>
+            </span>
+            <span class="pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 12h12"/></svg>
+              <span data-i18n="hero.badgeFs">NTFS • FAT32 • exFAT • Carving</span>
+            </span>
+            <span class="pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.2" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+              <span data-i18n="hero.badgeCli">GUI + CLI inclusa</span>
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="./download.html" class="btn btn-green">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span data-i18n="hero.ctaDownload">Scarica ReviveDisk v1.0</span>
+            </a>
+            <a href="./how-it-works.html" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <span data-i18n="hero.ctaGuide">Come funziona</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="app-mockup" role="img" aria-label="Anteprima simulata dell'interfaccia di ReviveDisk">
+          <div class="mock-titlebar">
+            <div class="mock-title-left">
+              <img src="./assets/img/favicon.svg" alt="" width="16" height="16" aria-hidden="true" />
+              <span>ReviveDisk</span>
+            </div>
+            <div class="mock-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+          <div class="mock-top">
+            <span class="mock-drive" data-i18n="mock.drive">E:\ [USB Drive] - NTFS (58 GB)</span>
+            <span class="mock-filter-info" data-i18n="mock.filter">Tipo: Tutti i file | ☑ Solo cancellati</span>
+          </div>
+          <div class="mock-split">
+            <div class="mock-tree">
+              <div data-i18n="mock.treeRoot">▾ ☑ Tutti i file</div>
+              <div class="mock-indent-1" data-i18n="mock.treeDocs">▾ ☐ Documenti</div>
+              <div class="mock-deleted mock-indent-2" data-i18n="mock.treeInvoices">☑ Fatture (canc.)</div>
+              <div class="mock-deleted mock-indent-1" data-i18n="mock.treePhotos">☐ Foto_2026 (canc.)</div>
+            </div>
+            <div class="mock-list">
+              <div class="mock-hdr">
+                <span data-i18n="mock.colName">Nome File</span>
+                <span data-i18n="mock.colHealth">Stato Recupero</span>
+                <span data-i18n="mock.colSize">Dim.</span>
+              </div>
+              <div class="mock-row selected mock-deleted">
+                <span>☑ bilancio.xlsx</span>
+                <span><span class="dot dot-ok" aria-hidden="true"></span><span data-i18n="mock.healthGood">Ottimo</span></span>
+                <span>128 KB</span>
+              </div>
+              <div class="mock-row mock-deleted">
+                <span>☑ fattura_01.pdf</span>
+                <span><span class="dot dot-ok" aria-hidden="true"></span><span data-i18n="mock.healthGood">Ottimo</span></span>
+                <span>312 KB</span>
+              </div>
+              <div class="mock-row mock-deleted">
+                <span>☐ tramonto.jpg</span>
+                <span><span class="dot dot-fair" aria-hidden="true"></span><span data-i18n="mock.healthFair">Discreto</span></span>
+                <span>3,4 MB</span>
+              </div>
+              <div class="mock-row mock-deleted">
+                <span>☐ vecchio_zip.zip</span>
+                <span><span class="dot dot-bad" aria-hidden="true"></span><span data-i18n="mock.healthBad">Critico</span></span>
+                <span>18,5 MB</span>
+              </div>
+            </div>
+          </div>
+          <div class="mock-footer">
+            <span class="mock-btn mock-btn-scan" data-i18n="mock.btnScan">Avvia Scansione</span>
+            <span class="mock-btn mock-btn-recover" data-i18n="mock.btnRecover">Recupera Selezionati</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="container">
+        <span class="section-tag" data-i18n="features.tag">Potente dietro le quinte</span>
+        <h2 data-i18n="features.title">Progettato per essere semplice, sicuro e trasparente</h2>
+        <p class="section-sub" data-i18n="features.subtitle">
+          Molti programmi promettono il recupero gratuito ma ti bloccano a 500 MB chiedendo un abbonamento.
+          ReviveDisk ti dà controllo totale sui tuoi dati, dalla scansione alla verifica dell'integrità.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3 data-i18n="features.f1Title">Vista in Semitrasparenza</h3>
+            <p data-i18n="features.f1Desc">I file e le cartelle eliminati appaiono in semitrasparenza e corsivo all'interno del loro albero originale, così li distingui a colpo d'occhio.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3 data-i18n="features.f2Title">Controllo Integrità Reale</h3>
+            <p data-i18n-html="features.f2Desc">Analizza la <code>$Bitmap</code> NTFS e la tabella FAT per segnalare se i cluster sono ancora liberi (Ottimo), parziali (Discreto) o sovrascritti (Critico).</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3 data-i18n="features.f3Title">Dischi Formattati (Carving)</h3>
+            <p data-i18n="features.f3Desc">Con la Scansione Profonda cerca direttamente nei settori grezzi le firme di JPG, PNG, PDF, DOCX/XLSX/PPTX, ZIP e MP4 anche dopo una formattazione veloce.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </div>
+            <h3 data-i18n="features.f4Title">Anteprima Immagini Live</h3>
+            <p data-i18n="features.f4Desc">Fai doppio clic su qualsiasi foto trovata (.jpg, .png, .bmp, .gif) per verificarne l'integrità in anteprima prima ancora di salvarla.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box green" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 data-i18n="features.f5Title">Sola Lettura &amp; Protezione</h3>
+            <p data-i18n="features.f5Desc">Il disco di origine viene aperto esclusivamente in sola lettura. Un blocco automatico impedisce di salvare i file recuperati sullo stesso disco.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 data-i18n="features.f6Title">Tema Scuro &amp; 6 Lingue</h3>
+            <p data-i18n="features.f6Desc">Scegli tra Tema Scuro e Chiaro, rileva automaticamente la lingua di sistema (IT, EN, ES, FR, DE, PT) e avvisa se rileva SSD TRIM.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="./assets/js/components.js" defer></script>
+  <script src="./assets/js/i18n.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

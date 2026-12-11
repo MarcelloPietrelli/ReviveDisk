@@ -1,0 +1,171 @@
+{
+  "a11y": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "openMenu": "Navigationsmenü öffnen"
+  },
+  "nav": {
+    "home": "Startseite",
+    "howItWorks": "Funktionsweise & CLI",
+    "about": "Über & Datenschutz",
+    "cta": "Kostenlos laden",
+    "langLabel": "Sprache"
+  },
+  "pages": {
+    "home": {
+      "title": "ReviveDisk — Kostenlose Datenrettung für Windows",
+      "description": "ReviveDisk ist eine kostenlose Windows-Software zur Wiederherstellung gelöschter Dateien und formatierter Datenträger (NTFS, FAT32, exFAT, File Carving) mit GUI und CLI."
+    },
+    "howItWorks": {
+      "title": "So funktioniert ReviveDisk — GUI-, CLI-Anleitung & FAQ",
+      "description": "Schritt-für-Schritt-Anleitung für die grafische Oberfläche und ReviveDiskCLI.exe, File-Carving-Erklärung, Cluster-Status und technische FAQ."
+    },
+    "download": {
+      "title": "ReviveDisk kostenlos herunterladen — SHA-256 & Systemanforderungen",
+      "description": "Laden Sie ReviveDisk v1.0 portable für Windows 10 & 11 ohne GB-Limit herunter. SHA-256-Prüfsumme verifizieren und Sicherheitshinweise lesen."
+    },
+    "about": {
+      "title": "Über das Projekt, Freeware-Lizenz & Datenschutz — ReviveDisk",
+      "description": "Erfahren Sie mehr über den Entwickler von ReviveDisk, die unbegrenzte Freeware-Lizenz, Offline-Datenschutz und den Haftungsausschluss."
+    }
+  },
+  "hero": {
+    "tag": "Freeware für Windows 10 & 11",
+    "titleBefore": "Gelöschte Dateien retten,",
+    "titleAccent": "ohne Limits und Überraschungen.",
+    "subtitle": "<strong>ReviveDisk</strong> scannt Festplatten, USB-Sticks und SD-Karten im sicheren Schreibschutz-Modus. Gelöschte Objekte werden halbtransparent angezeigt, Cluster geprüft und auch formatierte Datenträger wiederhergestellt.",
+    "badgeFree": "100% Kostenlos (kein GB-Limit)",
+    "badgeFs": "NTFS • FAT32 • exFAT • Carving",
+    "badgeCli": "GUI + CLI enthalten",
+    "ctaDownload": "ReviveDisk v1.0 herunterladen",
+    "ctaGuide": "So funktioniert's"
+  },
+  "mock": {
+    "drive": "E:\\ [USB Drive] - NTFS (58 GB)",
+    "filter": "Typ: Alle Dateien | ☑ Nur gelöschte",
+    "treeRoot": "▾ ☑ Alle Dateien",
+    "treeDocs": "▾ ☐ Dokumente",
+    "treeInvoices": "☑ Rechnungen (gel.)",
+    "treePhotos": "☐ Fotos_2026 (gel.)",
+    "colName": "Dateiname",
+    "colHealth": "Zustand",
+    "colSize": "Größe",
+    "healthGood": "Sehr gut",
+    "healthFair": "Mittel",
+    "healthBad": "Kritisch",
+    "btnScan": "Scan starten",
+    "btnRecover": "Auswahl retten"
+  },
+  "features": {
+    "tag": "Leistungsstark im Kern",
+    "title": "Entwickelt für Einfachheit, Sicherheit und Transparenz",
+    "subtitle": "Viele Programme versprechen kostenlose Rettung, blockieren aber nach 500 MB mit einem Abo. ReviveDisk gibt Ihnen volle Kontrolle vom Scan bis zur Integritätsprüfung.",
+    "f1Title": "Halbtransparente Ansicht",
+    "f1Desc": "Gelöschte Dateien und Ordner erscheinen halbtransparent und kursiv in ihrer ursprünglichen Ordnerstruktur und sind sofort erkennbar.",
+    "f2Title": "Echte Integritätsprüfung",
+    "f2Desc": "Analysiert die NTFS-<code>$Bitmap</code> und die FAT-Tabelle, um freie (Sehr gut), teilweise belegte (Mittel) oder überschriebene Cluster (Kritisch) zu melden.",
+    "f3Title": "Formatierte Laufwerke (Carving)",
+    "f3Desc": "Der Tiefenscan durchsucht Rohsektoren nach JPG-, PNG-, PDF-, DOCX/XLSX/PPTX-, ZIP- und MP4-Signaturen auch nach einer Schnellformatierung.",
+    "f4Title": "Live-Bildvorschau",
+    "f4Desc": "Doppelklicken Sie auf gefundene Fotos (.jpg, .png, .bmp, .gif), um deren Zustand vor dem Speichern in der Vorschau zu prüfen.",
+    "f5Title": "Schreibschutz & Sicherung",
+    "f5Desc": "Das Quelllaufwerk wird ausschließlich schreibgeschützt geöffnet. Eine Sperre verhindert das Speichern geretteter Dateien auf demselben Laufwerk.",
+    "f6Title": "Dunkles Design & 6 Sprachen",
+    "f6Desc": "Wechseln Sie zwischen Dunkel- und Hellmodus, automatische Spracherkennung (IT, EN, ES, FR, DE, PT) und Warnung bei erkanntem SSD-TRIM."
+  },
+  "guide": {
+    "tag": "Schritt-für-Schritt-Anleitung",
+    "title": "So verwenden Sie ReviveDisk",
+    "subtitle": "Nutzen Sie die geführte grafische Oberfläche oder automatisieren Sie Scans und Wiederherstellungen mit <code>ReviveDiskCLI.exe</code> in der Eingabeaufforderung.",
+    "tabGui": "Grafische Oberfläche (GUI)",
+    "tabCli": "Befehlszeile (CLI)",
+    "s1Title": "Quelllaufwerk oder Ordner wählen",
+    "s1Desc": "Wählen Sie oben das Laufwerk (z. B. USB-Stick oder Festplatte) oder nutzen Sie <strong>Durchsuchen...</strong> für einen bestimmten Ordner. Nach Formatierung <strong>Tiefenscan</strong> aktivieren.",
+    "s2Title": "Starten & Live-Dashboard verfolgen",
+    "s2Desc": "Klicken Sie auf <strong>Scan starten</strong>. Sie sehen live gefundene Fotos, Dokumente, Videos und Archive samt Restzeit. Sie können jederzeit anhalten, ohne Ergebnisse zu verlieren.",
+    "s3Title": "Durchsuchen, prüfen und auswählen",
+    "s3Desc": "Navigieren Sie im Baum links oder suchen Sie nach Namen. Doppelklick auf Fotos öffnet die Vorschau; Rechtsklick bietet Schnellauswahl (z. B. alle <code>.pdf</code>).",
+    "s4Title": "Auf einem anderen Laufwerk speichern",
+    "s4Desc": "Sobald ein Element markiert ist, erscheint das Ziel-Feld. Wählen Sie einen Ordner auf einem <strong>anderen Laufwerk</strong> und klicken Sie auf <strong>Auswahl retten</strong>.",
+    "legendGood": "<strong>Sehr gut:</strong> Cluster noch frei, vollständige Rettung sehr wahrscheinlich.",
+    "legendFair": "<strong>Mittel:</strong> fragmentierte Datei, aus Carving oder teilweise belegt.",
+    "legendBad": "<strong>Kritisch:</strong> Cluster bereits mit neuen Daten überschrieben."
+  },
+  "carving": {
+    "title": "Technische Grenzen von Formatierung & File Carving",
+    "desc": "Im <strong>Tiefenscan</strong> liest die Software Rohsektoren nach bekannten Dateiköpfen aus. Nach einer Schnellformatierung gerettete Dateien <strong>verlieren Originalnamen und Ordnerstruktur</strong>; stark fragmentierte Dateien können beschädigt sein. Nach Vollformatierung (Nullen) oder SSD-TRIM ist keine Rettung möglich."
+  },
+  "cli": {
+    "c1": "1. Vollständige Befehlsübersicht anzeigen (/lang:de für Deutsch hinzufügen):",
+    "c2": "2. Alle angeschlossenen Laufwerke mit Dateisystem und SSD-/TRIM-Erkennung auflisten:",
+    "c3": "3. Gelöschte Dateien auf E:\\ scannen und in der Konsole anzeigen (ohne Speichern):",
+    "c4": "4. Alle gelöschten PDFs aus E:\\Dokumente nach D:\\Rettung wiederherstellen:",
+    "c5": "5. Rettung von formatiertem Laufwerk (nur Fotos im Zustand Sehr gut, ohne Rückfrage):",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "copyError": "Fehler",
+    "thOption": "Option",
+    "thDesc": "Beschreibung",
+    "o1": "Nur scannen und Ergebnisse in der Konsole ausgeben, ohne Dateien zu kopieren.",
+    "o2": "Tiefenscan (File Carving) für formatierte oder beschädigte Datenträger.",
+    "o3": "Kategorie filtern: <code>all</code>, <code>img</code>, <code>doc</code>, <code>media</code>, <code>arch</code>.",
+    "o4": "Nach Namen oder Platzhaltern filtern (z. B. <code>/name:rechnung</code> oder <code>/name:*.jpg</code>).",
+    "o5": "Zustand filtern: <code>all</code>, <code>fair</code> (sehr gut+mittel), <code>good</code> (nur sehr gut).",
+    "o6": "CLI-Sprache: <code>en</code> (Standard), <code>it</code>, <code>es</code>, <code>fr</code>, <code>de</code>, <code>pt</code>, <code>auto</code>.",
+    "o7": "Automatische Bestätigung für Batch-Skripte (<code>.bat</code>). Quelle und Ziel müssen unterschiedliche Laufwerke sein."
+  },
+  "faq": {
+    "tag": "Häufige Fragen",
+    "title": "Haben Sie Fragen?",
+    "subtitle": "Schnelle Antworten auf die häufigsten Fälle bei der Datenrettung.",
+    "q1": "Ist es wirklich kostenlos ohne Größenlimit?",
+    "a1": "Ja, zu 100 %. Es gibt kein Datei- oder Gigabyte-Limit und keine versteckte kostenpflichtige \"Pro\"-Version. Frei nutzbar für Privat und Beruf.",
+    "q2": "Warum darf ich gerettete Dateien nicht auf demselben Laufwerk speichern?",
+    "a2": "Das Schreiben auf das Quelllaufwerk könnte genau jene freien Cluster überschreiben, in denen sich noch Ihre gelöschten Daten befinden. ReviveDisk blockiert dies automatisch.",
+    "q3": "Kann ich Dateien von einem formatierten Laufwerk retten?",
+    "a3": "Ja, nach einer Schnellformatierung auf HDD, USB-Stick oder SD-Karte über den Tiefenscan. Eine vollständige Formatierung überschreibt alle Sektoren physisch.",
+    "q4": "Warum sind Dateien auf manchen SSDs nicht wiederherstellbar?",
+    "a4": "Moderne SSDs nutzen den TRIM-Befehl: Kurz nach dem Löschen bereinigt der SSD-Controller die Speicherblöcke physisch. Das ist eine Hardware-Grenze für jedes Tool."
+  },
+  "dl": {
+    "tag": "Direkt-Download",
+    "title": "ReviveDisk herunterladen",
+    "subtitle": "Portables Paket, sofort einsatzbereit (keine Installation nötig, keine Adware, unbegrenzte Rettung).",
+    "safetyTitle": "WICHTIGSTE REGEL VOR DEM DOWNLOAD",
+    "safetyDesc": "Nutzen Sie das betroffene Laufwerk sofort nicht mehr! <strong>Laden und entpacken Sie ReviveDisk nicht auf demselben Laufwerk</strong>, von dem Sie Daten retten möchten (z. B. bei Verlust auf C:\\ besser auf USB von einem anderen PC oder auf D:\\ speichern).",
+    "pkgTitle": "ReviveDisk v1.0.0 — Komplettpaket (GUI + CLI)",
+    "pkgDesc": "Enthält <code>ReviveDisk.exe</code>, <code>ReviveDiskCLI.exe</code>, Kurzanleitungen und Freeware-Lizenz.",
+    "metaVer": "Version: <strong>1.0.0 (Dezember 2026)</strong>",
+    "metaLic": "Lizenz: <strong>Freeware (Kostenlos)</strong>",
+    "metaSys": "System: <strong>Windows 10 / 11 (x64 / x86)</strong>",
+    "btnDownload": "Von GitHub Releases herunterladen (.zip)",
+    "btnGuide": "Anleitung lesen",
+    "smartscreen": "<strong>Hinweis zu Windows SmartScreen & UAC:</strong> Als unabhängiges Projekt ohne kostenpflichtiges Zertifikat kann Windows <em>\"Der Computer wurde durch Windows geschützt\"</em> anzeigen (klicken Sie auf <strong>Weitere Informationen → Trotzdem ausführen</strong>). Administratorrechte erforderlich.",
+    "hashTitle": "Integritätsprüfung (SHA-256)",
+    "hashDesc": "Überprüfen Sie nach dem Download die ZIP-Prüfsumme mit PowerShell gegen den auf GitHub Releases veröffentlichten Hash:",
+    "reqTitle": "Systemanforderungen & Hinweise",
+    "req1": "Windows 10 oder Windows 11 mit .NET Framework 4.8 (in aktuellen Windows-Versionen integriert).",
+    "req2": "Unterstützt mechanische Festplatten, USB-Sticks und SD-Karten mit NTFS, FAT32 oder exFAT.",
+    "req3": "Ausreichend RAM für Komplettscans großer Laufwerke empfohlen sowie Administratorrechte.",
+    "req4": "Bei modernen internen SSDs mit aktiviertem TRIM werden gelöschte Blöcke schnell hardwareseitig geleert.",
+    "changelogTitle": "Versionshinweise v1.0.0",
+    "changelogItem": "Erste öffentliche Version: NTFS/FAT32/exFAT-Parser, File Carving, Live-Bildvorschau, Dunkel-/Hellmodus, 6 Sprachen und CLI."
+  },
+  "about": {
+    "tag": "Das Projekt",
+    "title": "Über mich, Lizenz & Datenschutz",
+    "subtitle": "Volle Transparenz zur Entwicklung von ReviveDisk, Offline-Nutzung und Haftungsausschluss.",
+    "authorTitle": "Hallo, ich bin Marcello",
+    "authorP1": "Ich habe <strong>ReviveDisk</strong> mit einem einfachen Ziel entwickelt: ein <strong>klares, leichtgewichtiges und wirklich kostenloses</strong> Datenrettungs-Tool anzubieten, ohne 500-MB-Sperre im Notfall.",
+    "authorP2": "Die Software wurde in <strong>VB.NET (.NET Framework 4.8)</strong> mit direktem Zugriff auf native Windows-APIs, eigenen Binärparsern für NTFS, FAT32 und exFAT sowie GUI und CLI entwickelt.",
+    "btnGithub": "GitHub-Profil",
+    "btnIssues": "Fehler melden / Feedback",
+    "privacyTitle": "Datenschutz & 100% Offline",
+    "privacyDesc": "ReviveDisk arbeitet vollständig lokal auf Ihrem PC: keine Telemetrie, kein Hochladen von Dateinamen oder Vorschauen. Diese statische Website speichert lediglich Ihre Sprachauswahl im <code>localStorage</code> des Browsers.",
+    "warrantyTitle": "Haftungsausschluss",
+    "warrantyDesc": "ReviveDisk wird kostenlos \"wie besehen\" (AS IS) bereitgestellt. Keine Software kann 100 % Rettung garantieren: Der Erfolg hängt vom Zustand des Datenträgers, der verstrichenen Zeit und möglichem Überschreiben oder TRIM ab."
+  },
+  "footer": {
+    "copyright": "<strong>ReviveDisk</strong> &copy; 2026 Marcello &mdash; Freeware für Windows (kostenlose private und kommerzielle Nutzung).",
+    "disclaimer": "Die Software wird \"wie besehen\" (\"AS IS\") ohne ausdrückliche oder stillschweigende Gewährleistung bereitgestellt. Der Erfolg hängt vom Zustand des Datenträgers und überschriebenen Clustern ab."
+  }
+}
