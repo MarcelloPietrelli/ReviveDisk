@@ -112,6 +112,20 @@
       tabs[nextIdx].focus();
       tabs[nextIdx].click();
     });
+	
+	// 4. Fallback avatar se l'immagine non è raggiungibile
+    const avatarImg = document.querySelector('.avatar-img');
+    if (avatarImg) {
+      const showFallback = () => {
+        avatarImg.hidden = true;
+        const fallback = avatarImg.nextElementSibling;
+        if (fallback) fallback.hidden = false;
+      };
+      avatarImg.addEventListener('error', showFallback);
+      if (avatarImg.complete && avatarImg.naturalWidth === 0) {
+        showFallback();
+      }
+    }
   }
 
   if (document.readyState === 'loading') {
